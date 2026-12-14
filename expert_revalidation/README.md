@@ -1,0 +1,5 @@
+# Retrospective expert revalidation
+
+Five independent experts assessed the four final descriptions that were revised before the original LLM collection: L3, R2, S4 and S8. Three satisfy all original thresholds; S8 misses only the four-of-five categorical agreement requirement and remains ambiguous. Thirteen of the fourteen final scenarios therefore satisfy the criteria. This is a retrospective validation of the frozen descriptions, not a new prospective test of the original LLM experiment. Ratings of earlier versions are not pooled.
+
+The public directory contains the output-cleared analysis notebook and selected aggregate result tables only. It deliberately omits raw survey responses, individual ratings, demographic and experience breakdowns, and survey-administration materials. The original participant-level files and amendment records must remain in approved institutional storage. The notebook can be run privately with the original Qualtrics CSV, archived revalidation QSF and frozen scenario manifest; follow its path setup. Aggregate tables are descriptive; the four scenarios are purposively selected and do not support population inference.

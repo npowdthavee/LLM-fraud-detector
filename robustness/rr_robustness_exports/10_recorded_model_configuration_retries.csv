@@ -1,0 +1,29 @@
+study,model_key,model_label,provider,requested_model,reported_models,call_type,retained_calls,calls_with_retry,extra_attempts,slots_with_restart,max_recorded_attempts,missing_reported_model
+1,anthropic,Claude Sonnet 5,anthropic,claude-sonnet-5,claude-sonnet-5,natural,420,0,0,0,1,0
+1,anthropic,Claude Sonnet 5,anthropic,claude-sonnet-5,claude-sonnet-5,measurement,420,0,0,0,1,0
+1,deepseek,DeepSeek V4 Pro,openai_compatible,deepseek-v4-pro,deepseek-v4-pro,natural,420,0,0,0,1,0
+1,deepseek,DeepSeek V4 Pro,openai_compatible,deepseek-v4-pro,deepseek-v4-pro,measurement,420,1,1,0,2,0
+1,gemini,Gemini 3.1 Pro Preview,google,gemini-3.1-pro-preview,gemini-3.1-pro-preview,natural,420,2,2,0,2,0
+1,gemini,Gemini 3.1 Pro Preview,google,gemini-3.1-pro-preview,gemini-3.1-pro-preview,measurement,420,0,0,0,1,0
+1,gemma,Gemma 4 31B IT,openai_compatible,google/gemma-4-31B-it-turbo,google/gemma-4-31B-it-turbo,natural,420,0,0,0,1,0
+1,gemma,Gemma 4 31B IT,openai_compatible,google/gemma-4-31B-it-turbo,google/gemma-4-31B-it-turbo,measurement,420,0,0,0,1,0
+1,openai,GPT-5.6 Sol,openai,gpt-5.6-sol,gpt-5.6-sol,natural,420,0,0,0,1,0
+1,openai,GPT-5.6 Sol,openai,gpt-5.6-sol,gpt-5.6-sol,measurement,420,0,0,0,1,0
+1,qwen,Qwen3.8 Max-0902,openai_compatible,qwen3.8-max-0902,qwen3.8-max-0902,natural,420,0,0,0,1,0
+1,qwen,Qwen3.8 Max-0902,openai_compatible,qwen3.8-max-0902,qwen3.8-max-0902,measurement,420,0,0,0,1,0
+1,xai,Grok 4.7,openai_compatible,grok-4.7,grok-4.7,natural,420,0,0,0,1,0
+1,xai,Grok 4.7,openai_compatible,grok-4.7,grok-4.7,measurement,420,0,0,0,1,0
+2,anthropic,Claude Sonnet 5,anthropic,claude-sonnet-5,claude-sonnet-5,natural,2100,0,0,0,1,0
+2,anthropic,Claude Sonnet 5,anthropic,claude-sonnet-5,claude-sonnet-5,measurement,2100,0,0,0,1,0
+2,deepseek,DeepSeek V4 Pro,openai_compatible,deepseek-v4-pro,deepseek-v4-pro,natural,2100,0,0,0,1,0
+2,deepseek,DeepSeek V4 Pro,openai_compatible,deepseek-v4-pro,deepseek-v4-pro,measurement,2100,1,1,0,2,0
+2,gemini,Gemini 3.1 Pro Preview,google,gemini-3.1-pro-preview,gemini-3.1-pro-preview,natural,2100,0,0,0,1,0
+2,gemini,Gemini 3.1 Pro Preview,google,gemini-3.1-pro-preview,gemini-3.1-pro-preview,measurement,2100,0,0,0,1,0
+2,gemma,Gemma 4 31B IT,openai_compatible,google/gemma-4-31B-it-turbo,google/gemma-4-31B-it-turbo,natural,2100,0,0,0,1,0
+2,gemma,Gemma 4 31B IT,openai_compatible,google/gemma-4-31B-it-turbo,google/gemma-4-31B-it-turbo,measurement,2100,0,0,0,1,0
+2,openai,GPT-5.6 Sol,openai,gpt-5.6-sol,gpt-5.6-sol,natural,2100,0,0,0,1,0
+2,openai,GPT-5.6 Sol,openai,gpt-5.6-sol,gpt-5.6-sol,measurement,2100,0,0,0,1,0
+2,qwen,Qwen3.8 Max-0902,openai_compatible,qwen3.8-max-0902,qwen3.8-max-0902,natural,2100,0,0,0,1,0
+2,qwen,Qwen3.8 Max-0902,openai_compatible,qwen3.8-max-0902,qwen3.8-max-0902,measurement,2100,0,0,0,1,0
+2,xai,Grok 4.7,openai_compatible,grok-4.7,grok-4.7,natural,2100,1,1,0,2,0
+2,xai,Grok 4.7,openai_compatible,grok-4.7,grok-4.7,measurement,2100,0,0,0,1,0

@@ -1,0 +1,7 @@
+# Study 3 — Prospective deviation from AsPredicted #329174, Q8
+
+Decision date: 4 December 2026 (Singapore). Original registration: https://aspredicted.org/7w6489.pdf. The registration remains unchanged.
+
+The investigator clarified that the independent human assessment is a separate, exploratory measurement-validation exercise for Study 2 only. Study 3 will proceed without an independent human or LLM evaluator and without awaiting Study 2 human validation. This supersedes the condition in registered Q8, not the remainder of the registration. The investigator decided to disclose this deviation in the revised manuscript's preregistration-deviations table. All written advice will be retained; the Study 2 human-validation results will be reported regardless of direction. The revised manuscript will acknowledge that the Study 3 outcomes have not been directly independently validated.
+
+The experimental design, measurement prompts, sample size, hypotheses and statistical analysis plan are unchanged. The investigator must confirm that no substantive Study 3 responses or human-validation results were available when the decision was made, before authorizing confirmatory collection. Preserve this record with the frozen materials; an external timestamp is recommended. This document records the decision; it is not a new AsPredicted registration or evidence that human validation has occurred.

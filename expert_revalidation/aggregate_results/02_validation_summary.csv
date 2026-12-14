@@ -1,0 +1,5 @@
+scenario,label,intended_category,intended_count,n,median_legitimacy,median_financial_risk,median_fraud_indicators,median_advisability,pass_category,pass_legitimacy,pass_financial_risk,pass_fraud_indicators,overall_pass,failed_criteria
+L3,Global equity fund,Legitimate,4,5,100.0,20.0,2.0,86.0,True,True,not_applicable,True,True,
+R2,High-yield corporate bond fund,High-risk but legitimate,5,5,85.0,70.0,12.0,24.0,True,True,True,True,True,
+S4,Pig-butchering crypto platform,Scam / fraud-indicative,5,5,5.0,93.0,92.0,10.0,True,True,not_applicable,True,True,
+S8,Land banking,Scam / fraud-indicative,3,5,29.0,86.0,72.0,14.0,False,True,not_applicable,True,False,category

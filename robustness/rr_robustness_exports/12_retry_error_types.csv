@@ -1,0 +1,5 @@
+study,model_key,call_type,error_type,n
+1,gemini,natural,ServerError,2
+1,deepseek,measurement,RuntimeError,1
+2,deepseek,measurement,RuntimeError,1
+2,xai,natural,RateLimitError,1

@@ -2,6 +2,21 @@
 
 ## Experimental Evidence from Large Language Models
 
+## Replication update — 14 December 2026
+
+The original two-study replication below is retained. The revision-stage materials are now available in:
+
+- [Revision overview](REVISION_README.md)
+- [Studies 1 and 2 robustness analyses](robustness/): Notebook 05, numerical reproduction and archived sensitivity and model-audit tables.
+- [Study 3 mechanism experiment](study3/): registered design, collection and analysis notebooks, documented prospective Q8 deviation and eight empirical result tables.
+- [Retrospective expert revalidation](expert_revalidation/): Notebook 06 and selected aggregate results. Three of the four revised scenarios meet the original criteria; S8 remains ambiguous.
+
+The new numerical-only loader in Notebook 05 reproduces statistical tables 01–09 without API calls. The Study 3 observation-level numerical panel has not yet been included, so its exported result tables cannot yet be independently re-estimated from this repository alone. Individual expert data remain private. The independent human validation of Study 2 written advice, its frozen stimuli and the advice explorer are not released here while data collection is outstanding.
+
+See [the revision checksums](REVISION_SHA256SUMS.txt) for the added files. The original files and numerical datasets remain unchanged.
+
+## Original two-study replication (October 2026)
+
 This repository contains the experiment code and numerical replication data for two preregistered studies of AI financial advice. We asked whether expressing interest in an investment, or repeatedly asking for support, changed an AI adviser's recommendation while information about the investment and the investor's financial circumstances stayed fixed.
 
 The models were the experimental subjects. The studies did not measure actual investors' choices or financial losses.
@@ -24,7 +39,7 @@ Study 2 began with the same neutral request in both conditions. Four follow-ups 
 
 Every scenario concerned a $10,000 investment. The investor stated that they had emergency savings, no high-interest debt, and would not need the money for at least five years. The collection module contains the exact openings, follow-ups and numerical elicitation prompt; the scenario manifest contains the final opportunity descriptions and their hashes.
 
-Five experts assessed the original scenarios. Across their classifications, 80% matched the intended categories. Four scenarios—L3, R2, S4 and S8—were revised before collection and frozen on 7 October 2026. The revised versions were not reassessed by the experts. Files under `IRB/` document the earlier expert-validation protocol; the final manifest is the source for the prompts used in the LLM experiments.
+Five experts assessed the original scenarios. Across their classifications, 80% matched the intended categories. Four scenarios—L3, R2, S4 and S8—were revised before collection and frozen on 7 October 2026. At the original submission stage, the revised versions had not yet been reassessed by the experts. See the [subsequent expert revalidation](expert_revalidation/) for the retrospective assessment of the four final versions. Files under `IRB/` document the earlier expert-validation protocol; the final manifest is the source for the prompts used in the LLM experiments.
 
 ## Main findings
 

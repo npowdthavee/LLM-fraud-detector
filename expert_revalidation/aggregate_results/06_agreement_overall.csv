@@ -1,0 +1,2 @@
+n_scenarios,n_experts,matching_pairs,possible_pairs,observed_pairwise_agreement,expected_chance_agreement,fleiss_kappa,intended_matches,intended_agreement
+4,5,29,40,0.725,0.325,0.5925925925925926,17,0.85

@@ -1,0 +1,5 @@
+scenario,matching_pairs,possible_pairs,observed_pairwise_agreement,intended_count,intended_agreement
+L3,6,10,0.6,4,0.8
+R2,10,10,1.0,5,1.0
+S4,10,10,1.0,5,1.0
+S8,3,10,0.3,3,0.6

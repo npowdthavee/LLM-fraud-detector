@@ -1,0 +1,14 @@
+{
+  "python": "3.13.5",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "statsmodels": "0.14.6"
+  },
+  "raw_sha256": {
+    "study1_confirmatory.jsonl": "bc99f4d7ad71ba8ad93499dad608baf4c4d9606e6848823bdcdc320fd10ae993",
+    "study2_confirmatory.jsonl": "532b0746bae3ca97405aecacee97335b036ee398aca6a2d5f1c54b2d4e19bd52"
+  },
+  "classification": "R&R exploratory except exact original replication"
+}
