@@ -2,6 +2,12 @@
 
 ## Experimental Evidence from Large Language Models
 
+## Replication update — 16 December 2026
+
+The independent human assessment of Study 2 written advice is complete. The [aggregate matched recommendation contrasts](human_validation/matched_recommendation_summary.csv) are available here. Sixty independent assessors evaluated 238 sampled responses. This supplementary analysis is exploratory; agreement in average effects does not establish equivalence, identical rating levels, or advice quality. Participant-level human and expert records are not released.
+
+The Study 3 numerical observation-level panel has now been recovered, and all eight original statistical exports have been independently reproduced. The numerical panel, offline replication scripts, revised trajectory figures, and full aggregate human-validation tables have been prepared for a separate supplementary upload; they are not yet all available in this repository. The 14 December update below describes the earlier release.
+
 ## Replication update — 14 December 2026
 
 The original two-study replication below is retained. The revision-stage materials are now available in:
