@@ -6,7 +6,26 @@
 
 The independent human assessment of Study 2 written advice is complete. The [aggregate matched recommendation contrasts](human_validation/matched_recommendation_summary.csv) are available here. Sixty independent assessors evaluated 238 sampled responses. This supplementary analysis is exploratory; agreement in average effects does not establish equivalence, identical rating levels, or advice quality. Participant-level human and expert records are not released.
 
-The Study 3 numerical observation-level panel has now been recovered, and all eight original statistical exports have been independently reproduced. The numerical panel, offline replication scripts, revised trajectory figures, and full aggregate human-validation tables have been prepared for a separate supplementary upload; they are not yet all available in this repository. The 14 December update below describes the earlier release.
+The Study 3 numerical observation-level panel has now been recovered, and all eight original statistical exports have been independently reproduced.
+
+**[Download the revision-stage replication supplement (ZIP)](JBEF_Replication_Update_2026-12-16.zip).** This archive contains 46 files, including the Study 3 numerical panel, offline replication scripts and reference results, five updated trajectory figures with pointwise 95% confidence intervals, aggregate human-validation tables, the analysis source, random stimulus-sampling verification, and SHA-256 checksums.
+
+### Reproduce the supplementary analyses
+
+1. Download or clone this repository and extract `JBEF_Replication_Update_2026-12-16.zip` into the repository root, preserving the archive's directory structure.
+2. Read `REPLICATION_UPDATE_2026-12-16.md` and `numerical_replication/README.md` in the extracted supplement.
+3. Install the numerical-analysis dependencies and run the offline scripts:
+
+   ```bash
+   python -m pip install -r numerical_replication/requirements.txt
+   python numerical_replication/reproduce_study3.py
+   python numerical_replication/make_trajectory_figures.py
+   ```
+
+4. For Studies 1–2, use the original Notebook 02 and robustness Notebook 05 as documented below and in `REVISION_README.md`.
+5. For the independent human assessment, see `human_validation/README.md`, the analysis source, and the aggregate exports in the supplement. The frozen stratified random sampling procedure was independently verified; participant-level ratings are restricted and are necessary to re-estimate the human and expert analyses.
+
+The three LLM experiments can be numerically reproduced without paid API calls. The numerical supplement does not contain Study 3 written advice or original provider event logs. The original 14 December release is retained below for historical context.
 
 ## Replication update — 14 December 2026
 
@@ -17,7 +36,7 @@ The original two-study replication below is retained. The revision-stage materia
 - [Study 3 mechanism experiment](study3/): registered design, collection and analysis notebooks, documented prospective Q8 deviation and eight empirical result tables.
 - [Retrospective expert revalidation](expert_revalidation/): Notebook 06 and selected aggregate results. Three of the four revised scenarios meet the original criteria; S8 remains ambiguous.
 
-The new numerical-only loader in Notebook 05 reproduces statistical tables 01–09 without API calls. The Study 3 observation-level numerical panel has not yet been included, so its exported result tables cannot yet be independently re-estimated from this repository alone. Individual expert data remain private. The independent human validation of Study 2 written advice, its frozen stimuli and the advice explorer are not released here while data collection is outstanding.
+At the time of the 14 December release, the numerical-only loader in Notebook 05 reproduced statistical tables 01–09 without API calls. The Study 3 observation-level panel and human-validation results were not yet included. These have since been addressed by the 16 December supplement above; individual human and expert data remain private.
 
 See [the revision checksums](REVISION_SHA256SUMS.txt) for the added files. The original files and numerical datasets remain unchanged.
 
@@ -153,4 +172,4 @@ Enable pilot calls deliberately with `RUN_TECHNICAL_PILOT_API_CALLS = True`. For
 
 ## Anonymous review copy
 
-This GitHub repository is associated with its owner's account and is not an anonymous review link. The existing `IRB/` materials also require an identity check before inclusion in a review copy. An anonymous archive should contain a separate snapshot of the relevant code and data, with identifying metadata and links checked, and an anonymous preregistration link or redacted registration document. No anonymous archive URL has been generated yet.
+This GitHub repository is associated with its owner's account and is not an anonymous review link. The existing `IRB/` materials also require an identity check before inclusion in a review copy. An anonymous archive should contain a separate snapshot of the relevant code and data, with identifying metadata and links checked, and an anonymous preregistration link or redacted registration document. For anonymous review, use the separate anonymised archive supplied with the submission rather than this identifying repository.
